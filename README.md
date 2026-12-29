@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-YouTube Transcript, Comments & Video Data API MCP Server is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://youtubeapi.io/
+VideoDataAPI provides real-time YouTube transcript, video metadata, comments, search and channel feed data via a simple REST API. It offers affordable pricing with pay‑as‑you‑go rates and a free tier of credits for new users. The service targets developers building applications that need accurate, up‑to‑date YouTube content information.
+
+**Areas:** Video Transcripts · Metadata API · Comments API · Search API · Channel Data · Developer Tools
+
+## YouTube Transcript, Comments & Video Data API MCP Server on APIs.io
+
+Everything profiled for YouTube Transcript, Comments & Video Data API MCP Server is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/youtubeapi-io/](https://apis.io/providers/youtubeapi-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [YouTube Transcript, Comments & Video Data API MCP Server Channels & Creators API](https://apis.io/apis/youtubeapi-io/youtubeapi-io-channels-creators-api/) — The Channels & Creators API from YouTube Transcript, Comments & Video Data API MCP Server, for channels & creators.
+- [YouTube Transcript, Comments & Video Data API MCP Server Comments & Sentiment API](https://apis.io/apis/youtubeapi-io/youtubeapi-io-comments-sentiment-api/) — The Comments & Sentiment API from YouTube Transcript, Comments & Video Data API MCP Server, for comments & sentiment.
+- [YouTube Transcript, Comments & Video Data API MCP Server Search & Discovery API](https://apis.io/apis/youtubeapi-io/youtubeapi-io-search-discovery-api/) — The Search & Discovery API from YouTube Transcript, Comments & Video Data API MCP Server, for search & discovery.
+- [YouTube Transcript, Comments & Video Data API MCP Server Transcripts & Captions API](https://apis.io/apis/youtubeapi-io/youtubeapi-io-transcripts-captions-api/) — The Transcripts & Captions API from YouTube Transcript, Comments & Video Data API MCP Server, for transcripts & captions.
+- [YouTube Transcript, Comments & Video Data API MCP Server Videos & Shorts API](https://apis.io/apis/youtubeapi-io/youtubeapi-io-videos-shorts-api/) — The Videos & Shorts API from YouTube Transcript, Comments & Video Data API MCP Server, for videos & shorts.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [YouTube Transcript, Comments & Video Data API MCP Server Agentic Access](https://apis.io/agentic-access/youtubeapi-io/youtubeapi-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ChannelData](https://apis.io/schemas/youtubeapi-io/youtubeapi-io-channel-data/)
+- [CommentData](https://apis.io/schemas/youtubeapi-io/youtubeapi-io-comment-data/)
+- [ResponseMeta](https://apis.io/schemas/youtubeapi-io/youtubeapi-io-response-meta/)
+- [SubtitlesGenerateData](https://apis.io/schemas/youtubeapi-io/youtubeapi-io-subtitles-generate-data/)
+- [TranscriptData](https://apis.io/schemas/youtubeapi-io/youtubeapi-io-transcript-data/)
+- [VideoData](https://apis.io/schemas/youtubeapi-io/youtubeapi-io-video-data/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Youtubeapi Io Context](https://apis.io/jsonld/youtubeapi-io/youtubeapi-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [YouTube Transcript, Comments & Video Data API MCP Server API Rules](https://apis.io/rules/youtubeapi-io/youtubeapi-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [YouTube Transcript, Comments & Video Data API MCP Server Authentication](https://apis.io/security/youtubeapi-io/youtubeapi-io-authentication/)
+- [YouTube Transcript, Comments & Video Data API MCP Server Domain Security](https://apis.io/security/youtubeapi-io/youtubeapi-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [YouTube Transcript, Comments & Video Data API MCP Server Plans Pricing](https://apis.io/plans/youtubeapi-io/youtubeapi-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [YouTube Transcript, Comments & Video Data API MCP Server Rate Limits](https://apis.io/rate-limits/youtubeapi-io/youtubeapi-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://youtubeapi.io/)
+- [Getting started](https://videodataapi.com/guides/youtube-api-mcp-server-guide)
+- [API reference](https://videodataapi.com/docs)
+- [Pricing](https://videodataapi.com/pricing)
+- [Terms of service](https://videodataapi.com/terms)
+- [Privacy policy](https://videodataapi.com/privacy)
+- [Status](https://videodataapi.com/status)
+
+## API Evangelist rating
+
+**Kin Score 58.9** — strong · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 88.3 |
+| Contract quality | 71.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.4 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 53.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/youtubeapi-io/](https://apis.io/providers/youtubeapi-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for YouTube Transcript, Comments & Video Data API MCP Server: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/youtubeapi-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
